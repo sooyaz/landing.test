@@ -1,11 +1,24 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>관리자 페이지</title>
+    <link rel="stylesheet" href="../style.css">
+    <script type="module" src="../lib/firebase.js"></script>
+    <script src="../lib/admin.js"></script>
 </head>
 <body>
-  <h1>관리자 페이지 진입</h1>
+    <main>
+        <section class="data-section">
+            <h2>제출된 데이터 목록</h2>
+            <div class="data-actions">
+                <button id="download-csv-btn">CSV 다운로드</button>
+            </div>
+            <div id="data-list-container">
+                <p>데이터를 불러오는 중...</p>
+            </div>
+        </section>
+    </main>
 </body>
 </html>
